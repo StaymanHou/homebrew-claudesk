@@ -1,6 +1,6 @@
 cask "claudesk" do
-  version "0.12.1"
-  sha256 "b190d0cdacba26db6763428730ec42209666dc2af3388afd28f1a2b997797375"
+  version "0.12.2"
+  sha256 "ac799cca7840e79779bbc17ebf39342fc7b8fba7244473e1464668ed32ed65af"
 
   url "https://github.com/StaymanHou/Claudesk/releases/download/v#{version}/Claudesk_#{version}_aarch64.dmg"
   name "Claudesk"
